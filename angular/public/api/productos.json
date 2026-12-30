@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Taza de cerámica",
+    "precio": 12,
+    "imagen": "/img/taza.svg",
+    "descripcion": "Hecha a mano, esmaltada por dentro y apta para el lavaplatos."
+  },
+  {
+    "id": 2,
+    "nombre": "Molinillo manual",
+    "precio": 39,
+    "imagen": "/img/molinillo.svg",
+    "descripcion": "Muelas cónicas de acero y 18 niveles de molienda."
+  },
+  {
+    "id": 3,
+    "nombre": "Prensa francesa",
+    "precio": 27,
+    "imagen": "/img/prensa.svg",
+    "descripcion": "Vidrio de borosilicato y filtro de doble malla."
+  },
+  {
+    "id": 4,
+    "nombre": "Café de origen",
+    "precio": 14,
+    "imagen": "/img/cafe.svg",
+    "descripcion": "Tostión media, notas de panela y cacao."
+  },
+  {
+    "id": 5,
+    "nombre": "Jarra para leche",
+    "precio": 18,
+    "imagen": "/img/jarra.svg",
+    "descripcion": "Acero inoxidable, pico fino para arte latte."
+  }
+]

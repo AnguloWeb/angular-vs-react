@@ -1,0 +1,7 @@
+{
+  "id": 2,
+  "nombre": "Molinillo manual",
+  "precio": 39,
+  "imagen": "/img/molinillo.svg",
+  "descripcion": "Muelas cónicas de acero y 18 niveles de molienda."
+}

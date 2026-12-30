@@ -1,0 +1,7 @@
+{
+  "id": 1,
+  "nombre": "Taza de cerámica",
+  "precio": 12,
+  "imagen": "/img/taza.svg",
+  "descripcion": "Hecha a mano, esmaltada por dentro y apta para el lavaplatos."
+}
